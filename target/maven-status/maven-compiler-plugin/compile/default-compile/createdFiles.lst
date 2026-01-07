@@ -1,0 +1,5 @@
+com\mycompany\votingsystem\LoginForm.class
+com\mycompany\votingsystem\VotingSystem.class
+com\mycompany\votingsystem\DBConnection.class
+com\mycompany\votingsystem\VoterForm.class
+com\mycompany\votingsystem\CandidateForm.class
